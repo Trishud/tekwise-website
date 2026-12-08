@@ -36,6 +36,16 @@ const FAQS = [
     answer:
       'Yes. Tekwise supports multi-protocol GPS hardware and server-to-server cloud synchronization, allowing fleets to migrate vehicles, calibrated sensors, and customer geofences without replacing compatible trackers.',
   },
+  {
+    question: 'Does Tekwise include fleet maintenance, DVIR inspections, and fuel receipt logging?',
+    answer:
+      'Yes. Our Fleet Maintenance & Service module automates odometer- and engine-hour-based service reminders, mobile pre-trip DVIR checklists, workshop work orders, and manual fuel receipt entries reconciled against calibrated GPS fuel probes.',
+  },
+  {
+    question: 'Does Tekwise offer AI video telematics, route optimization, compliance, and TMS?',
+    answer:
+      'Yes. Tekwise provides 4G MDVR/dashcam live streaming with ADAS/DMS fatigue and distraction alerts, multi-stop route optimization, Transport Management (TMS) trip dispatch and billing, and automated regulatory compliance alerts for NTSA, insurance, speed governors, and cold-chain audits.',
+  },
 ] as const
 
 export function FaqSection() {

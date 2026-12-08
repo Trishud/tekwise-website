@@ -31,13 +31,21 @@ export const CAPABILITY_PILLARS = [
     detail: 'Driver & sales clerk Android app with control-room video calls',
   },
   {
+    label: 'AI Video & Fleet Compliance',
+    detail: 'Live 4G dashcams, ADAS/DMS alerts & NTSA/insurance renewals',
+  },
+  {
+    label: 'Maintenance, Routes & TMS',
+    detail: 'Preventive service, DVIR inspections, route optimization & trip billing',
+  },
+  {
     label: 'Instant Self-Onboarding',
     detail: 'QR/IMEI tracker setup, calibration profiles & instant sub-orgs',
   },
 ] as const
 
 export interface PlatformModule {
-  id: 'cold-chain' | 'fuel' | 'routes' | 'onboarding' | 'remote'
+  id: 'cold-chain' | 'fuel' | 'routes' | 'video' | 'maintenance' | 'compliance' | 'onboarding' | 'remote'
   tabLabel: string
   headline: string
   summary: string
@@ -106,31 +114,118 @@ export const PLATFORM_MODULES: PlatformModule[] = [
   },
   {
     id: 'routes',
-    tabLabel: 'Dispatch & Field App',
-    headline: 'Unite route spreadsheets, drivers, sales clerks, and control room',
+    tabLabel: 'Route Optimization & TMS',
+    headline: 'Optimize delivery routes, manage TMS trips, and connect field staff',
     summary:
-      'Upload daily delivery schedules with custom Excel templates, track live route progress, and connect field staff directly to your dispatch desk.',
+      'Sequence multi-stop routes to cut mileage, manage order-to-delivery Transport Management (TMS) workflows, upload custom Excel schedules, and connect drivers & sales clerks directly to your control room.',
     capabilities: [
       {
-        title: 'Custom Excel Route Import Templates',
+        title: 'Smart Route Optimization & Custom Excel Dispatch',
         description:
-          'Import multi-sheet daily dispatch spreadsheets in seconds with automatic customer geofence matching and missed-stop tracking.',
+          'Optimize multi-stop delivery sequences and import multi-sheet Excel/CSV schedules with automatic customer geofence matching, live ETAs, and missed-stop alerts.',
       },
       {
-        title: 'Driver & Sales Clerk Mobile Modes',
+        title: 'End-to-End Transport Management (TMS)',
         description:
-          'Drivers sign in at route start and sign off after delivery while sales clerks log store check-ins, drop comments, and missed stop reasons.',
+          'Manage trip orders, dispatch assignments, digital proof-of-delivery (POD), customer trip billing/invoicing, expense tracking, and driver settlement in one place.',
       },
       {
-        title: 'Control Room Video Call Queue',
+        title: 'Driver & Sales Clerk App + Control Room Video',
         description:
-          'Escalate field or cold-chain issues immediately with built-in multi-technician incoming video calls from the dispatch control room.',
+          'Drivers sign in at route start and sign off on completion while sales clerks log store check-ins, drop comments, and escalate issues via built-in control-room video calls.',
       },
     ],
     specs: [
-      { label: 'Dispatch Input', value: 'Custom Excel / CSV Templates' },
+      { label: 'Dispatch & TMS', value: 'Route Optimization · Orders · POD · Billing' },
       { label: 'Mobile Client', value: 'Tekwise Field Visits (Android)' },
       { label: 'Cloud Sync', value: 'Multi-Protocol & Server-to-Server' },
+    ],
+  },
+  {
+    id: 'video',
+    tabLabel: 'AI Video Telematics',
+    headline: 'Live 4G dashcam visibility with AI driver safety coaching',
+    summary:
+      'Protect drivers, cargo, and fleet reputation with multi-channel 4G MDVR/dashcams, real-time live streaming, and onboard AI detection for fatigue, distraction, and collision risk.',
+    capabilities: [
+      {
+        title: 'Live Multi-Channel Video & Historical Playback',
+        description:
+          'Stream road-facing, cab-facing, and cargo-bay cameras live from the web or mobile portal with instant cloud clip retrieval for incident investigation.',
+      },
+      {
+        title: 'ADAS & DMS AI Safety Alerts',
+        description:
+          'Detect drowsiness, phone use, smoking, seatbelt violations, tailgating, and lane departure in real time with in-cab voice warnings and control-room alerts.',
+      },
+      {
+        title: 'Event-Triggered Evidence Clips',
+        description:
+          'Automatically upload pre- and post-event video clips on harsh braking, impact, panic button press, or unauthorized door openings for insurance and claim defense.',
+      },
+    ],
+    specs: [
+      { label: 'Camera Support', value: '2–8 Ch 4G Dashcam & MDVR (JT/T 1078)' },
+      { label: 'AI Safety', value: 'ADAS · DMS Fatigue & Distraction' },
+      { label: 'Evidence Storage', value: 'Event Clips · Live Stream · Cloud Archive' },
+    ],
+  },
+  {
+    id: 'maintenance',
+    tabLabel: 'Fleet Maintenance & Service',
+    headline: 'Preventive maintenance, digital inspections, and fuel log control',
+    summary:
+      'Cut unplanned breakdowns and workshop overspend with odometer- and engine-hour-triggered service schedules, mobile DVIR inspections, work orders, and manual fuel receipt reconciliation.',
+    capabilities: [
+      {
+        title: 'Automated Preventive Service Schedules',
+        description:
+          'Trigger service reminders automatically from live GPS odometer, engine hours, or calendar intervals across oil changes, tires, brakes, and refrigeration unit servicing.',
+      },
+      {
+        title: 'Digital DVIR Inspections & Work Orders',
+        description:
+          'Drivers complete pre-trip checklists on mobile with defect photos; mechanics convert failed items directly into tracked work orders with parts and labor costs.',
+      },
+      {
+        title: 'Fuel Entry Logging & Sensor Reconciliation',
+        description:
+          'Record station fuel receipts, expenses, and odometer fills alongside calibrated GPS fuel probe readings to catch discrepancies and track true cost per kilometer.',
+      },
+    ],
+    specs: [
+      { label: 'Triggers', value: 'GPS Odometer · Engine Hours · Calendar' },
+      { label: 'Workshop Tools', value: 'DVIR · Work Orders · Parts & Costs' },
+      { label: 'Fuel Control', value: 'Receipt Logs + Tank Sensor Audit' },
+    ],
+  },
+  {
+    id: 'compliance',
+    tabLabel: 'Compliance & Audit',
+    headline: 'Stay audit-ready across regulatory renewals and cold-chain standards',
+    summary:
+      'Centralize every vehicle document, driver license, and thermal audit trail with automated expiry alerts and one-click inspection reports.',
+    capabilities: [
+      {
+        title: 'Document & Regulatory Expiry Alerts',
+        description:
+          'Track NTSA inspections, insurance policies, speed governor certificates, road licenses, and driver permits with 30/15/7-day renewal escalations.',
+      },
+      {
+        title: 'Cold-Chain & HACCP Audit Reports',
+        description:
+          'Export tamper-evident trip and cold-room temperature compliance certificates with excursion summaries, dwell times, and digital sign-offs for food and pharma audits.',
+      },
+      {
+        title: 'Driver Safety & Policy Scorecards',
+        description:
+          'Enforce speeding, night-driving, geofence, and seat-belt policies with automated driver compliance scorecards and management audit logs.',
+      },
+    ],
+    specs: [
+      { label: 'Renewals', value: 'NTSA · Insurance · Speed Governor · Licenses' },
+      { label: 'Cold-Chain Audits', value: 'HACCP / Pharma PDF & Excel Certificates' },
+      { label: 'Escalations', value: 'Automated 30 / 15 / 7-Day Alerts' },
     ],
   },
   {
@@ -236,7 +331,19 @@ export const INDUSTRIES = [
   {
     name: 'FMCG Distribution & Data Centers',
     description:
-      'Field-force delivery check-ins for sales clerks alongside wireless temperature monitoring for server rooms and critical IT racks.',
-    highlights: ['Driver & sales clerk app', 'Control-room video queue', 'Server room IoT sensors'],
+      'Route-optimized field-force delivery check-ins for sales clerks alongside dedicated cold-room, fridge, and server-room wireless temperature portals.',
+    highlights: ['Route optimization & TMS', 'Driver & sales clerk app', 'Dedicated cold-room & IoT portal'],
+  },
+  {
+    name: 'Ready-Mix Concrete & Heavy Construction',
+    description:
+      'Specialized fleet visibility for transit mixers, tippers, and heavy machinery with fuel security, engine-hour maintenance, and site turnaround tracking.',
+    highlights: ['Mixer & plant turnaround tracking', 'Engine-hour maintenance', 'Anti-siphoning fuel probes'],
+  },
+  {
+    name: 'Enterprise Fleet Maintenance & Compliance',
+    description:
+      'Unified preventive servicing, digital DVIR inspections, AI dashcam safety, and regulatory renewal tracking for commercial transport operators.',
+    highlights: ['Preventive service & DVIR', 'AI video telematics (ADAS/DMS)', 'NTSA & insurance compliance'],
   },
 ] as const

@@ -1,5 +1,11 @@
 import { motion, useReducedMotion } from 'motion/react'
-import { CheckCircle, Broadcast, DeviceMobileCamera } from '@phosphor-icons/react'
+import {
+  CheckCircle,
+  Broadcast,
+  DeviceMobileCamera,
+  VideoCamera,
+  Wrench,
+} from '@phosphor-icons/react'
 
 export function SolutionsBento() {
   const reduceMotion = useReducedMotion()
@@ -186,6 +192,72 @@ export function SolutionsBento() {
                 </p>
                 <p className="mt-1 text-sm text-slate-700">Control-room video call queue</p>
               </div>
+            </div>
+          </motion.article>
+
+          {/* Cell 5: AI Video Telematics & Fleet Compliance */}
+          <motion.article
+            initial={reduceMotion ? false : { opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.45 }}
+            className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-7 sm:p-8 lg:col-span-6"
+          >
+            <div>
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#464DA0]/10 text-[#464DA0]">
+                <VideoCamera size={24} weight="duotone" aria-hidden="true" />
+              </div>
+              <h3 className="mt-5 text-xl font-bold tracking-tight text-slate-900">
+                AI Video Telematics &amp; Fleet Compliance
+              </h3>
+              <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
+                Stream 4G dashcams and MDVRs live with ADAS/DMS fatigue and distraction alerts,
+                event-triggered video clips, and automated NTSA, insurance, speed governor, and
+                HACCP cold-chain compliance tracking.
+              </p>
+            </div>
+            <div className="mt-6 flex flex-wrap gap-2 border-t border-slate-200 pt-5">
+              {['4G Live Dashcams', 'ADAS & DMS AI', 'NTSA & Insurance Renewals', 'HACCP Audit PDFs'].map((tag) => (
+                <span
+                  key={tag}
+                  className="rounded-md border border-slate-200 bg-slate-50 px-2.5 py-1 font-mono text-xs text-slate-700"
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
+          </motion.article>
+
+          {/* Cell 6: Fleet Maintenance, Route Optimization & TMS */}
+          <motion.article
+            initial={reduceMotion ? false : { opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.45, delay: 0.06 }}
+            className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-[#F0FDF9] p-7 sm:p-8 lg:col-span-6"
+          >
+            <div>
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#26A7A2]/15 text-[#0F766E]">
+                <Wrench size={24} weight="duotone" aria-hidden="true" />
+              </div>
+              <h3 className="mt-5 text-xl font-bold tracking-tight text-slate-900">
+                Fleet Maintenance, Route Optimization &amp; TMS
+              </h3>
+              <p className="mt-2.5 text-sm leading-relaxed text-slate-600">
+                Manage preventive service schedules, mobile DVIR inspections, work orders, and
+                manual fuel receipt audits alongside automated route optimization, trip billing,
+                and proof-of-delivery Transport Management (TMS).
+              </p>
+            </div>
+            <div className="mt-6 flex flex-wrap gap-2 border-t border-[#26A7A2]/20 pt-5">
+              {['Preventive Maintenance', 'DVIR & Work Orders', 'Route Optimization', 'TMS & Trip Billing'].map((tag) => (
+                <span
+                  key={tag}
+                  className="rounded-md border border-[#26A7A2]/25 bg-white px-2.5 py-1 font-mono text-xs text-slate-700"
+                >
+                  {tag}
+                </span>
+              ))}
             </div>
           </motion.article>
         </div>
