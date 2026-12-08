@@ -1,7 +1,7 @@
-import { Snowflake, FirstAidKit, Truck, Storefront } from '@phosphor-icons/react'
+import { Snowflake, FirstAidKit, Truck, Storefront, Buildings, ShieldCheck } from '@phosphor-icons/react'
 import { INDUSTRIES } from '../data/content'
 
-const INDUSTRY_ICONS = [Snowflake, FirstAidKit, Truck, Storefront]
+const INDUSTRY_ICONS = [Snowflake, FirstAidKit, Truck, Storefront, Buildings, ShieldCheck]
 
 export function IndustriesSection() {
   return (
@@ -17,9 +17,9 @@ export function IndustriesSection() {
           </p>
         </div>
 
-        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2">
+        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
           {INDUSTRIES.map((industry, idx) => {
-            const Icon = INDUSTRY_ICONS[idx]
+            const Icon = INDUSTRY_ICONS[idx % INDUSTRY_ICONS.length]
             return (
               <div
                 key={industry.name}
