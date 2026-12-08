@@ -4,7 +4,7 @@ export const SITE_CONFIG = {
   tagline: 'Smarter Fleet Management & Cold Chain Solutions',
   domain: 'tekwise.co.ke',
   // Swap to https://track.tekwise.co.ke once white-label CNAME is live
-  portalUrl: 'https://tekwise.vegagps.com',
+  portalUrl: 'https://track.tekwise.co.ke',
   email: 'josh@tekwise.co.ke',
   phoneDisplay: '+254 721 276 099',
   phoneHref: 'tel:+254721276099',

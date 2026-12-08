@@ -3,7 +3,7 @@
 > Smarter Fleet Management, End-to-End Cold Chain Monitoring, Precision Fuel Intelligence, and Wireless IoT Solutions for Commercial Fleets and Facilities in Kenya & East Africa.
 
 - **Website:** https://tekwise.co.ke
-- **Client Portal:** https://tekwise.vegagps.com
+- **Client Portal:** https://track.tekwise.co.ke
 - **Location:** Nairobi, Kenya (Serving Kenya & East Africa)
 - **Email:** josh@tekwise.co.ke
 - **Phone / WhatsApp:** +254 721 276 099
