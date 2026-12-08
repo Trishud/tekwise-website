@@ -1,0 +1,52 @@
+# Tekwise Smart Solutions
+
+> Smarter Fleet Management, End-to-End Cold Chain Monitoring, Precision Fuel Intelligence, and Wireless IoT Solutions for Commercial Fleets and Facilities in Kenya & East Africa.
+
+- **Website:** https://tekwise.co.ke
+- **Client Portal:** https://track.tekwise.co.ke
+- **Location:** Nairobi, Kenya (Serving Kenya & East Africa)
+- **Email:** jnganga@tekwise.co.ke
+- **Phone / WhatsApp:** +254 721 276 099
+
+## Core Solutions
+
+### 1. End-to-End Cold Chain & Cold Storage IoT
+- Wireless temperature and humidity sensors for refrigerated trucks (reefers), cold rooms, and chilled distribution hubs.
+- Eliminates manual paper temperature recording with 24/7 automated traceability and excursion alerts.
+- Captures exact drop-point temperatures, arrival times, stop durations, door-open events, and refrigeration unit status at every customer delivery geofence.
+
+### 2. Advanced Fuel Management & Anti-Siphoning
+- High-precision capacitive fuel level sensors calibrated per vehicle tank geometry for up to 99.2% volumetric accuracy.
+- Real-time detection of legitimate station refills versus unauthorized sudden fuel drains/siphoning with GPS coordinates and timestamps.
+- Custom fuel consumption, cost-per-kilometer, and idling waste reports for heavy commercial trucks, tankers, and backup generators.
+
+### 3. Connected M2M Fleet Management
+- Real-time GPS tracking, route replay, driver behavior analytics, bulk customer geofence imports, and remote immobilization.
+- Multi-protocol hardware compatibility and server-to-server cloud synchronization.
+- Dedicated multi-tenant client sub-organizations with role-based permissions.
+
+### 4. Dispatch Automation & Field Force Mobile App
+- Custom Excel/CSV route manifest import templates with automatic delivery geofence matching and missed drop-point tracking.
+- Tekwise Field Visits Android application supporting dedicated Driver (route start/sign-off) and Sales Clerk / Delivery Executive (store check-ins, drop comments, missed-stop reasons) workflows.
+- Built-in control-room to technician/driver live video call support queue.
+
+### 5. Instant Fleet Self-Onboarding & Sub-Organizations
+- Guided fleet self-onboarding with QR code and IMEI tracker registration for compatible GPS and IoT hardware.
+- Automated fuel tank and temperature sensor calibration profiles paired with bulk Excel geofence and route manifest imports.
+- Instant multi-tenant client and depot sub-organization creation with role-based permissions, alongside optional technician-assisted fitment across Kenya and East Africa.
+
+### 6. Remote Facility & Server Room Environmental Monitoring
+- Cost-effective wireless IoT temperature and humidity probes for data centers, server rooms, cold warehouses, and stationary assets without invasive cabling.
+
+## Industries Served
+- Dairy & Cold-Chain Distribution
+- Pharmaceuticals & Healthcare Logistics
+- Commercial Freight, Haulage & Fuel Logistics
+- FMCG Distribution & Field Sales Fleets
+- Enterprise Data Centers & Server Rooms
+
+## Key Pages
+- Home: https://tekwise.co.ke/
+- About Us: https://tekwise.co.ke/?page=about
+- Privacy Policy (Kenya Data Protection Act, 2019 aligned): https://tekwise.co.ke/?page=privacy
+- Terms of Service (Republic of Kenya): https://tekwise.co.ke/?page=terms

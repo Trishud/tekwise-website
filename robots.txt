@@ -1,0 +1,30 @@
+# Tekwise Smart Solutions — Search & AI Crawler Directives
+User-agent: *
+Allow: /
+
+# Explicitly welcome AI search & answer engines
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://tekwise.co.ke/sitemap.xml
+# AI-readable brand & solutions summary:
+# https://tekwise.co.ke/llms.txt
+# https://tekwise.co.ke/llm.txt
