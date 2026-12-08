@@ -1,22 +1,41 @@
-import { useState } from 'react'
+import { useState, type MouseEvent } from 'react'
 import { List, X, ArrowUpRight } from '@phosphor-icons/react'
 import { SITE_CONFIG } from '../data/content'
+import type { PageView } from '../App'
 
-const NAV_LINKS = [
-  { label: 'Solutions', href: '#solutions' },
-  { label: 'Platform', href: '#platform' },
-  { label: 'Deployment', href: '#deployment' },
-  { label: 'Industries', href: '#industries' },
+interface NavbarProps {
+  currentPage: PageView
+  onNavigate: (page: PageView, sectionHash?: string) => void
+}
+
+const SECTION_LINKS = [
+  { label: 'Solutions', hash: '#solutions' },
+  { label: 'Platform', hash: '#platform' },
+  { label: 'Industries', hash: '#industries' },
+  { label: 'FAQ', hash: '#faq' },
 ] as const
 
-export function Navbar() {
+export function Navbar({ currentPage, onNavigate }: NavbarProps) {
   const [menuOpen, setMenuOpen] = useState(false)
+
+  const handleSectionClick = (e: MouseEvent<HTMLAnchorElement>, hash: string) => {
+    e.preventDefault()
+    setMenuOpen(false)
+    onNavigate('home', hash)
+  }
+
+  const handlePageClick = (e: MouseEvent<HTMLAnchorElement>, target: PageView) => {
+    e.preventDefault()
+    setMenuOpen(false)
+    onNavigate(target)
+  }
 
   return (
     <header className="sticky top-0 z-50 h-[72px] border-b border-slate-200/80 bg-white/95 backdrop-blur-md">
       <div className="mx-auto flex h-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         <a
-          href="#top"
+          href="./"
+          onClick={(e) => handlePageClick(e, 'home')}
           className="flex shrink-0 items-center focus-visible:rounded-md"
           aria-label="Tekwise Smart Solutions Home"
         >
@@ -29,16 +48,29 @@ export function Navbar() {
           />
         </a>
 
-        <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
-          {NAV_LINKS.map((link) => (
+        <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
+          {SECTION_LINKS.map((link) => (
             <a
-              key={link.href}
-              href={link.href}
+              key={link.hash}
+              href={link.hash}
+              onClick={(e) => handleSectionClick(e, link.hash)}
               className="whitespace-nowrap text-sm font-medium text-slate-600 transition-colors hover:text-[#464DA0]"
             >
               {link.label}
             </a>
           ))}
+          <a
+            href="?page=about"
+            onClick={(e) => handlePageClick(e, 'about')}
+            aria-current={currentPage === 'about' ? 'page' : undefined}
+            className={`whitespace-nowrap text-sm font-medium transition-colors ${
+              currentPage === 'about'
+                ? 'font-semibold text-[#464DA0]'
+                : 'text-slate-600 hover:text-[#464DA0]'
+            }`}
+          >
+            About Us
+          </a>
         </nav>
 
         <div className="hidden items-center gap-3 lg:flex">
@@ -53,6 +85,7 @@ export function Navbar() {
           </a>
           <a
             href="#contact"
+            onClick={(e) => handleSectionClick(e, '#contact')}
             className="inline-flex items-center whitespace-nowrap rounded-lg bg-[#464DA0] px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#383e85] active:scale-[0.98]"
           >
             Book a Demo
@@ -77,16 +110,23 @@ export function Navbar() {
           className="border-b border-slate-200 bg-white px-4 pb-6 pt-3 shadow-lg lg:hidden"
         >
           <nav className="flex flex-col gap-1" aria-label="Mobile navigation">
-            {NAV_LINKS.map((link) => (
+            {SECTION_LINKS.map((link) => (
               <a
-                key={link.href}
-                href={link.href}
-                onClick={() => setMenuOpen(false)}
+                key={link.hash}
+                href={link.hash}
+                onClick={(e) => handleSectionClick(e, link.hash)}
                 className="rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-[#464DA0]"
               >
                 {link.label}
               </a>
             ))}
+            <a
+              href="?page=about"
+              onClick={(e) => handlePageClick(e, 'about')}
+              className="rounded-lg px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50 hover:text-[#464DA0]"
+            >
+              About Us
+            </a>
           </nav>
           <div className="mt-4 flex flex-col gap-2.5 border-t border-slate-100 pt-4">
             <a
@@ -100,7 +140,7 @@ export function Navbar() {
             </a>
             <a
               href="#contact"
-              onClick={() => setMenuOpen(false)}
+              onClick={(e) => handleSectionClick(e, '#contact')}
               className="inline-flex items-center justify-center rounded-lg bg-[#464DA0] px-4 py-2.5 text-sm font-semibold text-white"
             >
               Book a Demo
