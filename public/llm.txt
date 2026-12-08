@@ -3,7 +3,7 @@
 > Smarter Fleet Management, End-to-End Cold Chain Monitoring, Precision Fuel Intelligence, and Wireless IoT Solutions for Commercial Fleets and Facilities in Kenya & East Africa.
 
 - **Website:** https://tekwise.co.ke
-- **Client Portal:** https://track.vegagps.com
+- **Client Portal:** https://tekwise.vegagps.com
 - **Location:** Nairobi, Kenya (Serving Kenya & East Africa)
 - **Email:** josh@tekwise.co.ke
 - **Phone / WhatsApp:** +254 721 276 099
@@ -30,7 +30,12 @@
 - Tekwise Field Visits Android application supporting dedicated Driver (route start/sign-off) and Sales Clerk / Delivery Executive (store check-ins, drop comments, missed-stop reasons) workflows.
 - Built-in control-room to technician/driver live video call support queue.
 
-### 5. Remote Facility & Server Room Environmental Monitoring
+### 5. Instant Fleet Self-Onboarding & Sub-Organizations
+- Guided fleet self-onboarding with QR code and IMEI tracker registration for compatible GPS and IoT hardware.
+- Automated fuel tank and temperature sensor calibration profiles paired with bulk Excel geofence and route manifest imports.
+- Instant multi-tenant client and depot sub-organization creation with role-based permissions, alongside optional technician-assisted fitment across Kenya and East Africa.
+
+### 6. Remote Facility & Server Room Environmental Monitoring
 - Cost-effective wireless IoT temperature and humidity probes for data centers, server rooms, cold warehouses, and stationary assets without invasive cabling.
 
 ## Industries Served

@@ -6,11 +6,11 @@ export function DeploymentSteps() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl">
           <h2 className="text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
-            From hardware installation to live commercial tracking.
+            From self-onboarding or fitment to live commercial tracking.
           </h2>
           <p className="mt-4 text-base leading-relaxed text-slate-600">
-            We handle sensor fitment, tank and thermal calibration, geofence migration, and team
-            training so your operations never stall.
+            Choose guided fleet self-onboarding for rapid rollouts or full technician-assisted
+            sensor fitment, calibration, and team training so your operations never stall.
           </p>
         </div>
 

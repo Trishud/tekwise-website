@@ -1,18 +1,25 @@
 import { useEffect, useState } from 'react'
-import { ThermometerCold, GasPump, Path, Cpu, ArrowRight } from '@phosphor-icons/react'
+import { ThermometerCold, GasPump, Path, RocketLaunch, Cpu, ArrowRight } from '@phosphor-icons/react'
 import { PLATFORM_MODULES, type PlatformModule } from '../data/content'
 
 const TAB_ICONS = {
   'cold-chain': ThermometerCold,
   fuel: GasPump,
   routes: Path,
+  onboarding: RocketLaunch,
   remote: Cpu,
 } as const
 
 function getInitialModule(): PlatformModule['id'] {
   if (typeof window === 'undefined') return 'cold-chain'
   const param = new URLSearchParams(window.location.search).get('module')
-  if (param === 'cold-chain' || param === 'fuel' || param === 'routes' || param === 'remote') {
+  if (
+    param === 'cold-chain' ||
+    param === 'fuel' ||
+    param === 'routes' ||
+    param === 'onboarding' ||
+    param === 'remote'
+  ) {
     return param
   }
   return 'cold-chain'

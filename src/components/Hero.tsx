@@ -1,8 +1,8 @@
 import { motion, useReducedMotion } from 'motion/react'
-import { ArrowRight, ArrowUpRight, ThermometerCold, GasPump, MapPinLine, DeviceMobile } from '@phosphor-icons/react'
+import { ArrowRight, ArrowUpRight, ThermometerCold, GasPump, MapPinLine, DeviceMobile, RocketLaunch } from '@phosphor-icons/react'
 import { CAPABILITY_PILLARS, SITE_CONFIG } from '../data/content'
 
-const PILLAR_ICONS = [ThermometerCold, GasPump, MapPinLine, DeviceMobile]
+const PILLAR_ICONS = [ThermometerCold, GasPump, MapPinLine, DeviceMobile, RocketLaunch]
 
 export function Hero() {
   const reduceMotion = useReducedMotion()
@@ -73,7 +73,7 @@ export function Hero() {
                   LIVE TELEMETRY READY
                 </span>
                 <span className="font-mono text-slate-400">
-                  GPS · Cold Chain · Fuel Probes · Field App
+                  GPS · Cold Chain · Fuel Probes · Self-Onboarding
                 </span>
               </div>
             </div>
@@ -81,7 +81,7 @@ export function Hero() {
         </div>
 
         {/* Dedicated Capability Band directly beneath hero */}
-        <div className="mt-12 grid grid-cols-1 gap-4 border-t border-slate-200 pt-8 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
+        <div className="mt-12 grid grid-cols-1 gap-4 border-t border-slate-200 pt-8 sm:grid-cols-2 lg:mt-16 lg:grid-cols-5">
           {CAPABILITY_PILLARS.map((pillar, idx) => {
             const Icon = PILLAR_ICONS[idx]
             return (

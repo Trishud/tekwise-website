@@ -4,7 +4,7 @@ export const SITE_CONFIG = {
   tagline: 'Smarter Fleet Management & Cold Chain Solutions',
   domain: 'tekwise.co.ke',
   // Swap to https://track.tekwise.co.ke once white-label CNAME is live
-  portalUrl: 'https://track.vegagps.com',
+  portalUrl: 'https://tekwise.vegagps.com',
   email: 'josh@tekwise.co.ke',
   phoneDisplay: '+254 721 276 099',
   phoneHref: 'tel:+254721276099',
@@ -30,10 +30,14 @@ export const CAPABILITY_PILLARS = [
     label: 'Field Force & Video Support',
     detail: 'Driver & sales clerk Android app with control-room video calls',
   },
+  {
+    label: 'Instant Self-Onboarding',
+    detail: 'QR/IMEI tracker setup, calibration profiles & instant sub-orgs',
+  },
 ] as const
 
 export interface PlatformModule {
-  id: 'cold-chain' | 'fuel' | 'routes' | 'remote'
+  id: 'cold-chain' | 'fuel' | 'routes' | 'onboarding' | 'remote'
   tabLabel: string
   headline: string
   summary: string
@@ -130,6 +134,35 @@ export const PLATFORM_MODULES: PlatformModule[] = [
     ],
   },
   {
+    id: 'onboarding',
+    tabLabel: 'Self-Onboarding & Sub-Orgs',
+    headline: 'Bring new fleets, trackers, and sub-organizations online in minutes',
+    summary:
+      'Skip long setup queues with guided fleet self-onboarding. Register GPS trackers by QR or IMEI, apply automated sensor calibration profiles, bulk-import Excel geofences and routes, and spin up isolated client sub-organizations on demand.',
+    capabilities: [
+      {
+        title: 'QR & IMEI Tracker Registration',
+        description:
+          'Scan device QR codes or enter IMEI numbers to bind compatible GPS trackers, wireless BLE temperature probes, and fuel sensors directly to vehicles.',
+      },
+      {
+        title: 'Automated Sensor Calibration & Bulk Excel Import',
+        description:
+          'Apply standardized tank and thermal calibration profiles while uploading customer geofences, delivery stops, and route manifests in bulk from Excel.',
+      },
+      {
+        title: 'Instant Sub-Organization Creation',
+        description:
+          'Provision dedicated multi-tenant client or depot sub-organizations with role-based permissions for dispatchers, fleet managers, drivers, and sales clerks.',
+      },
+    ],
+    specs: [
+      { label: 'Device Provisioning', value: 'QR Scan · IMEI · Multi-Protocol' },
+      { label: 'Data Import', value: 'Bulk Excel Geofences & Routes' },
+      { label: 'Tenant Model', value: 'Instant Client Sub-Organizations' },
+    ],
+  },
+  {
     id: 'remote',
     tabLabel: 'Remote & Server Rooms',
     headline: 'Wireless IoT environmental monitoring for critical facilities',
@@ -163,21 +196,21 @@ export const PLATFORM_MODULES: PlatformModule[] = [
 export const DEPLOYMENT_STEPS = [
   {
     step: '01',
-    title: 'Hardware & Sensor Fitment',
+    title: 'Guided Self-Onboarding or Technician Fitment',
     description:
-      'Our technicians install GPS trackers, wireless temperature & humidity probes, door switches, and calibrated fuel sensors across your fleet or facility.',
+      'Onboard existing compatible GPS hardware yourself via QR/IMEI registration, or schedule our technicians to install trackers, wireless temperature probes, door switches, and calibrated fuel sensors.',
   },
   {
     step: '02',
-    title: 'Cloud Sync & Geofence Setup',
+    title: 'Automated Calibration, Sub-Orgs & Bulk Import',
     description:
-      'We calibrate sensors, connect new or existing GPS hardware, import customer delivery geofences, and configure your Excel route templates.',
+      'Spin up dedicated sub-organizations, apply automated sensor calibration profiles, and bulk-import customer delivery geofences and Excel route templates in minutes.',
   },
   {
     step: '03',
     title: 'Commercial Go-Live & After-Sales Support',
     description:
-      'Your dispatchers, drivers, and sales clerks go live on web and Android with hands-on onboarding and responsive local Kenyan technical support.',
+      'Your dispatchers, drivers, and sales clerks go live on web and Android with live control-room video support and responsive local Kenyan technical assistance.',
   },
 ] as const
 

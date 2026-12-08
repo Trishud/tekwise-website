@@ -27,6 +27,11 @@ const FAQS = [
       'Yes. Tekwise deploys cost-effective wireless IoT temperature and humidity sensors across cold storage warehouses, clinics, data centers, and server rooms to eliminate paper logs and alert teams before cooling failures cause damage.',
   },
   {
+    question: 'How does Tekwise fleet self-onboarding work?',
+    answer:
+      'Fleet managers can onboard vehicles, trackers, and new sub-organizations directly through the portal without waiting on manual backend setup. You can register compatible GPS devices by QR code or IMEI, apply automated fuel and temperature sensor calibration profiles, bulk-import customer geofences and routes from Excel, and invite dispatchers, drivers, and sales clerks with role-based access. Technician-assisted fitment is also available across Kenya and East Africa.',
+  },
+  {
     question: 'Can Tekwise integrate with existing GPS hardware on our fleet?',
     answer:
       'Yes. Tekwise supports multi-protocol GPS hardware and server-to-server cloud synchronization, allowing fleets to migrate vehicles, calibrated sensors, and customer geofences without replacing compatible trackers.',

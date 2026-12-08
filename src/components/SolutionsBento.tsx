@@ -153,15 +153,21 @@ export function SolutionsBento() {
                 <DeviceMobileCamera size={24} weight="duotone" aria-hidden="true" />
               </div>
               <h3 className="mt-5 text-xl font-bold tracking-tight text-slate-900">
-                Field Force App, Excel Route Dispatch &amp; Control Room Video
+                Self-Onboarding, Field Force App, Excel Dispatch &amp; Control Room Video
               </h3>
-              <p className="mt-2.5 max-w-[60ch] text-sm leading-relaxed text-slate-600">
-                Upload daily delivery spreadsheets with custom templates, let drivers and sales
-                clerks check in at every drop point, and connect field staff directly to your
-                control room via live technician video support.
+              <p className="mt-2.5 max-w-[62ch] text-sm leading-relaxed text-slate-600">
+                Onboard fleets and sub-organizations in minutes with QR/IMEI tracker registration
+                and bulk Excel imports, empower drivers and sales clerks on Android, and connect
+                field teams directly to your control room via live video support.
               </p>
             </div>
-            <div className="mt-6 grid grid-cols-1 gap-3 border-t border-[#464DA0]/15 pt-5 sm:grid-cols-3">
+            <div className="mt-6 grid grid-cols-1 gap-3 border-t border-[#464DA0]/15 pt-5 sm:grid-cols-2 lg:grid-cols-4">
+              <div>
+                <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#464DA0]">
+                  Self-Onboarding
+                </p>
+                <p className="mt-1 text-sm text-slate-700">QR/IMEI setup &amp; instant sub-orgs</p>
+              </div>
               <div>
                 <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#464DA0]">
                   Dispatch
@@ -176,7 +182,7 @@ export function SolutionsBento() {
               </div>
               <div>
                 <p className="font-mono text-xs font-semibold uppercase tracking-wider text-[#464DA0]">
-                  Support
+                  Video Support
                 </p>
                 <p className="mt-1 text-sm text-slate-700">Control-room video call queue</p>
               </div>

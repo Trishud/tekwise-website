@@ -93,8 +93,10 @@ export function AboutPage({ onNavigateHome }: AboutPageProps) {
               'Reefer truck & cold storage temperature traceability',
               'Capacitive fuel probes calibrated to 99.2% accuracy',
               'Connected M2M GPS tracking & bulk geofencing',
+              'Instant fleet self-onboarding & client sub-organizations',
               'Custom Excel route dispatch & missed-stop analytics',
               'Driver & sales clerk Android field visits app',
+              'Live control-room technician video support queue',
               'Data center & server room wireless IoT sensing',
             ].map((point) => (
               <li key={point} className="flex items-start gap-2.5 text-sm text-slate-700">
